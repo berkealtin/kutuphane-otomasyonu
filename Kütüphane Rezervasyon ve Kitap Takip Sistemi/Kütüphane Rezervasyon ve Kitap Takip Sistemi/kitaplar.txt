@@ -1,0 +1,10 @@
+Nutuk|Mustafa Kemal Atatürk|Siyaset|9789753435704|True|4|100000004,100000005
+Martin Eden|Jack London|Roman|9789754589253|True|3|
+Beyaz Diş|Jack London|Macera|9789754589307|False|2|
+Kürk Mantolu Madonna|Sabahattin Ali|Roman|9789753638020|False|2|
+Çalıkuşu|Reşat Nuri Güntekin|Roman|9789753638013|True|1|
+1984|George Orwell|Distopya|9789750718534|False|1|
+Suç ve Ceza|Fyodor Dostoyevski|Klasik|9789754589024|False|1|
+İnce Memed|Yaşar Kemal|Roman|9789750809713|False|0|
+Dönüşüm|Franz Kafka|Roman|9789754589437|False|0|
+Simyacı|Paulo Coelho|Roman|9786053608090|False|0|

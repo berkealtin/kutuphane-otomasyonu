@@ -1,0 +1,3 @@
+[01.12.2026 10:00] - Lina Deneme , Nutuk kitabını aldı
+[01.12.2026 10:01] - Çınar Örnek , Martin Eden kitabını aldı
+[01.12.2026 10:04] - Toprak Deneme , Çalıkuşu kitabını aldı
